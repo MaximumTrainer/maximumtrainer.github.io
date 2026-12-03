@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T20:19:31Z",
-  "issue_count": 222,
+  "generated_at": "2026-12-03T21:17:41Z",
+  "issue_count": 221,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -18,7 +18,7 @@
     {
       "name": "Data & LLM Experiments",
       "repo_count": 3,
-      "open_issue_count": 27
+      "open_issue_count": 26
     },
     {
       "name": "Other",
@@ -81,7 +81,7 @@
       "url": "https://github.com/MaximumTrainer/llm-cad",
       "description": "",
       "category": "Data & LLM Experiments",
-      "open_issue_count": 3
+      "open_issue_count": 2
     },
     {
       "name": "SilverSprint",
@@ -92,37 +92,6 @@
     }
   ],
   "issues": [
-    {
-      "id": "I_kwDOUJBGPs8AAAABk_F0Kw",
-      "repo": "llm-cad",
-      "number": 53,
-      "title": "Raise default polygon density and make mesh detail configurable",
-      "url": "https://github.com/MaximumTrainer/llm-cad/issues/53",
-      "labels": [
-        {
-          "name": "enhancement",
-          "color": "a2eeef"
-        },
-        {
-          "name": "area:ai-mesh",
-          "color": "0e8a16"
-        },
-        {
-          "name": "area:export",
-          "color": "0e8a16"
-        },
-        {
-          "name": "area:render",
-          "color": "0e8a16"
-        }
-      ],
-      "assignees": [
-        "MaximumTrainer"
-      ],
-      "created_at": "2026-12-03T19:48:44Z",
-      "updated_at": "2026-12-03T19:48:44Z",
-      "comment_count": 0
-    },
     {
       "id": "I_kwDOCvwDlc8AAAABZySdVg",
       "repo": "MaximumTrainer_Redux",
