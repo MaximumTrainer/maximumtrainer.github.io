@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:17:41Z",
-  "issue_count": 221,
+  "generated_at": "2026-12-03T22:19:11Z",
+  "issue_count": 220,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -18,7 +18,7 @@
     {
       "name": "Data & LLM Experiments",
       "repo_count": 3,
-      "open_issue_count": 26
+      "open_issue_count": 25
     },
     {
       "name": "Other",
@@ -77,18 +77,18 @@
       "open_issue_count": 8
     },
     {
-      "name": "llm-cad",
-      "url": "https://github.com/MaximumTrainer/llm-cad",
-      "description": "",
-      "category": "Data & LLM Experiments",
-      "open_issue_count": 2
-    },
-    {
       "name": "SilverSprint",
       "url": "https://github.com/MaximumTrainer/SilverSprint",
       "description": "SilverSprint is a \"Neural-First\" training platform. It operates on the principle that for aging sprinters, Central Nervous System (CNS) recovery is the primary bottleneck for performance. The application must automate the detection of neural fatigue and provide actionable \"Go/No-Go\" training recommendations.",
       "category": "Training & Fitness",
       "open_issue_count": 2
+    },
+    {
+      "name": "llm-cad",
+      "url": "https://github.com/MaximumTrainer/llm-cad",
+      "description": "",
+      "category": "Data & LLM Experiments",
+      "open_issue_count": 1
     }
   ],
   "issues": [
@@ -103,18 +103,6 @@
       "created_at": "2026-10-25T14:16:29Z",
       "updated_at": "2026-12-01T12:33:20Z",
       "comment_count": 1
-    },
-    {
-      "id": "I_kwDOUJBGPs8AAAABjWFXXw",
-      "repo": "llm-cad",
-      "number": 45,
-      "title": "Generate textured models: UVs, KTX2 materials and bark (virtualrow #846 / #847)",
-      "url": "https://github.com/MaximumTrainer/llm-cad/issues/45",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-11-28T15:02:18Z",
-      "updated_at": "2026-11-28T15:02:18Z",
-      "comment_count": 0
     },
     {
       "id": "I_kwDOUJBGPs8AAAABPNtj-Q",
