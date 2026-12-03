@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:22:43Z",
+  "generated_at": "2026-12-03T20:19:31Z",
   "issue_count": 222,
   "repo_count": 9,
   "category_count": 4,
@@ -92,6 +92,37 @@
     }
   ],
   "issues": [
+    {
+      "id": "I_kwDOUJBGPs8AAAABk_F0Kw",
+      "repo": "llm-cad",
+      "number": 53,
+      "title": "Raise default polygon density and make mesh detail configurable",
+      "url": "https://github.com/MaximumTrainer/llm-cad/issues/53",
+      "labels": [
+        {
+          "name": "enhancement",
+          "color": "a2eeef"
+        },
+        {
+          "name": "area:ai-mesh",
+          "color": "0e8a16"
+        },
+        {
+          "name": "area:export",
+          "color": "0e8a16"
+        },
+        {
+          "name": "area:render",
+          "color": "0e8a16"
+        }
+      ],
+      "assignees": [
+        "MaximumTrainer"
+      ],
+      "created_at": "2026-12-03T19:48:44Z",
+      "updated_at": "2026-12-03T19:48:44Z",
+      "comment_count": 0
+    },
     {
       "id": "I_kwDOCvwDlc8AAAABZySdVg",
       "repo": "MaximumTrainer_Redux",
@@ -1183,27 +1214,6 @@
       "created_at": "2026-09-03T08:12:57Z",
       "updated_at": "2026-09-14T07:08:08Z",
       "comment_count": 5
-    },
-    {
-      "id": "I_kwDOUJBGPs8AAAABRJbmjg",
-      "repo": "llm-cad",
-      "number": 38,
-      "title": "Memory cap is not enforced on macOS",
-      "url": "https://github.com/MaximumTrainer/llm-cad/issues/38",
-      "labels": [
-        {
-          "name": "P2",
-          "color": "fbca04"
-        },
-        {
-          "name": "area:sandbox",
-          "color": "0e8a16"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-09-14T05:54:02Z",
-      "updated_at": "2026-09-14T05:54:02Z",
-      "comment_count": 0
     },
     {
       "id": "I_kwDORwT0VM8AAAABRGpQ5A",
