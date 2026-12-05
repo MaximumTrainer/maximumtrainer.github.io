@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T22:19:11Z",
-  "issue_count": 220,
+  "generated_at": "2026-12-05T08:17:38Z",
+  "issue_count": 221,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -18,7 +18,7 @@
     {
       "name": "Data & LLM Experiments",
       "repo_count": 3,
-      "open_issue_count": 25
+      "open_issue_count": 26
     },
     {
       "name": "Other",
@@ -77,21 +77,33 @@
       "open_issue_count": 8
     },
     {
+      "name": "llm-cad",
+      "url": "https://github.com/MaximumTrainer/llm-cad",
+      "description": "",
+      "category": "Data & LLM Experiments",
+      "open_issue_count": 2
+    },
+    {
       "name": "SilverSprint",
       "url": "https://github.com/MaximumTrainer/SilverSprint",
       "description": "SilverSprint is a \"Neural-First\" training platform. It operates on the principle that for aging sprinters, Central Nervous System (CNS) recovery is the primary bottleneck for performance. The application must automate the detection of neural fatigue and provide actionable \"Go/No-Go\" training recommendations.",
       "category": "Training & Fitness",
       "open_issue_count": 2
-    },
-    {
-      "name": "llm-cad",
-      "url": "https://github.com/MaximumTrainer/llm-cad",
-      "description": "",
-      "category": "Data & LLM Experiments",
-      "open_issue_count": 1
     }
   ],
   "issues": [
+    {
+      "id": "I_kwDOUJBGPs8AAAABldMVgQ",
+      "repo": "llm-cad",
+      "number": 57,
+      "title": "Visual quality pass: build-time upgrades to generated scenery GLBs",
+      "url": "https://github.com/MaximumTrainer/llm-cad/issues/57",
+      "labels": [],
+      "assignees": [],
+      "created_at": "2026-12-05T07:52:06Z",
+      "updated_at": "2026-12-05T08:07:58Z",
+      "comment_count": 0
+    },
     {
       "id": "I_kwDOCvwDlc8AAAABZySdVg",
       "repo": "MaximumTrainer_Redux",
