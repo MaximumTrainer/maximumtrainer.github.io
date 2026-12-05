@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T09:14:58Z",
-  "issue_count": 221,
+  "generated_at": "2026-12-05T15:13:45Z",
+  "issue_count": 220,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 21
+      "open_issue_count": 20
     },
     {
       "name": "Developer Tools & Engineering",
@@ -60,7 +60,7 @@
       "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux",
       "description": "The original cross platform indoor cycling solution",
       "category": "Training & Fitness",
-      "open_issue_count": 11
+      "open_issue_count": 10
     },
     {
       "name": "synthetic-fabricate",
@@ -103,18 +103,6 @@
       "created_at": "2026-12-05T08:17:45Z",
       "updated_at": "2026-12-05T08:17:45Z",
       "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABZySdVg",
-      "repo": "MaximumTrainer_Redux",
-      "number": 395,
-      "title": "Rowing: Studio mode support for multiple rowers",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/395",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-10-25T14:16:29Z",
-      "updated_at": "2026-12-01T12:33:20Z",
-      "comment_count": 1
     },
     {
       "id": "I_kwDOUJBGPs8AAAABPNtj-Q",
