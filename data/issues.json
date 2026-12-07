@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T15:15:43Z",
-  "issue_count": 216,
+  "generated_at": "2026-12-07T17:14:56Z",
+  "issue_count": 215,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -13,7 +13,7 @@
     {
       "name": "Developer Tools & Engineering",
       "repo_count": 2,
-      "open_issue_count": 157
+      "open_issue_count": 156
     },
     {
       "name": "Data & LLM Experiments",
@@ -39,7 +39,7 @@
       "url": "https://github.com/MaximumTrainer/SdlcKnowledgeGraph",
       "description": "A **unified engineering knowledge graph** where each Git repository is a node",
       "category": "Developer Tools & Engineering",
-      "open_issue_count": 22
+      "open_issue_count": 21
     },
     {
       "name": "OpenFactstore",
@@ -1407,27 +1407,6 @@
       "assignees": [],
       "created_at": "2026-09-13T21:00:12Z",
       "updated_at": "2026-09-13T21:00:12Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDORwT0VM8AAAABRGnKwg",
-      "repo": "SdlcKnowledgeGraph",
-      "number": 89,
-      "title": "Emit \"change is now live\" and \"change is now failing\" events on the change feed, so an upstream workspace can close the loop from task to running software without diffing commits itself",
-      "url": "https://github.com/MaximumTrainer/SdlcKnowledgeGraph/issues/89",
-      "labels": [
-        {
-          "name": "type:feature",
-          "color": "1d76db"
-        },
-        {
-          "name": "tdd:acceptance-first",
-          "color": "006b75"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-09-13T20:58:25Z",
-      "updated_at": "2026-09-13T20:58:25Z",
       "comment_count": 0
     },
     {
