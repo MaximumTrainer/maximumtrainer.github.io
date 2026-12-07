@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T15:13:45Z",
-  "issue_count": 220,
+  "generated_at": "2026-12-07T12:21:58Z",
+  "issue_count": 218,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -13,7 +13,7 @@
     {
       "name": "Developer Tools & Engineering",
       "repo_count": 2,
-      "open_issue_count": 161
+      "open_issue_count": 159
     },
     {
       "name": "Data & LLM Experiments",
@@ -39,7 +39,7 @@
       "url": "https://github.com/MaximumTrainer/SdlcKnowledgeGraph",
       "description": "A **unified engineering knowledge graph** where each Git repository is a node",
       "category": "Developer Tools & Engineering",
-      "open_issue_count": 26
+      "open_issue_count": 24
     },
     {
       "name": "OpenFactstore",
@@ -1191,39 +1191,6 @@
       "assignees": [],
       "created_at": "2026-09-13T21:05:11Z",
       "updated_at": "2026-09-14T05:41:43Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDORwT0VM8AAAABRGo75w",
-      "repo": "SdlcKnowledgeGraph",
-      "number": 97,
-      "title": "feat(agents): MCP server generated from the ontology",
-      "url": "https://github.com/MaximumTrainer/SdlcKnowledgeGraph/issues/97",
-      "labels": [
-        {
-          "name": "type:feature",
-          "color": "1d76db"
-        },
-        {
-          "name": "area:backend",
-          "color": "5319e7"
-        },
-        {
-          "name": "area:ontology",
-          "color": "c2e0c6"
-        },
-        {
-          "name": "size:L",
-          "color": "ededed"
-        },
-        {
-          "name": "tdd:acceptance-first",
-          "color": "006b75"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-09-13T21:04:09Z",
-      "updated_at": "2026-09-14T05:40:38Z",
       "comment_count": 0
     },
     {
@@ -2613,39 +2580,6 @@
       "assignees": [],
       "created_at": "2026-09-04T05:52:52Z",
       "updated_at": "2026-09-04T05:52:52Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDORwT0VM8AAAABPpIdvQ",
-      "repo": "SdlcKnowledgeGraph",
-      "number": 31,
-      "title": "Add AI-agent query API: read-only GraphQL persisted queries with policy filter and an MCP server",
-      "url": "https://github.com/MaximumTrainer/SdlcKnowledgeGraph/issues/31",
-      "labels": [
-        {
-          "name": "type:feature",
-          "color": "1d76db"
-        },
-        {
-          "name": "area:backend",
-          "color": "5319e7"
-        },
-        {
-          "name": "area:security",
-          "color": "b60205"
-        },
-        {
-          "name": "size:L",
-          "color": "ededed"
-        },
-        {
-          "name": "tdd:acceptance-first",
-          "color": "006b75"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-09-04T05:52:50Z",
-      "updated_at": "2026-09-04T05:52:50Z",
       "comment_count": 0
     },
     {
