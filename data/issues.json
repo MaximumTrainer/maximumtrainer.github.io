@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T14:17:13Z",
-  "issue_count": 217,
+  "generated_at": "2026-12-07T15:15:43Z",
+  "issue_count": 216,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -13,7 +13,7 @@
     {
       "name": "Developer Tools & Engineering",
       "repo_count": 2,
-      "open_issue_count": 158
+      "open_issue_count": 157
     },
     {
       "name": "Data & LLM Experiments",
@@ -39,7 +39,7 @@
       "url": "https://github.com/MaximumTrainer/SdlcKnowledgeGraph",
       "description": "A **unified engineering knowledge graph** where each Git repository is a node",
       "category": "Developer Tools & Engineering",
-      "open_issue_count": 23
+      "open_issue_count": 22
     },
     {
       "name": "OpenFactstore",
@@ -1491,27 +1491,6 @@
       "assignees": [],
       "created_at": "2026-09-13T18:02:50Z",
       "updated_at": "2026-09-13T18:02:50Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDORwT0VM8AAAABRFsejQ",
-      "repo": "SdlcKnowledgeGraph",
-      "number": 76,
-      "title": "Add a graph change feed: cursor-based change log, SSE stream and outbound webhooks so agents and downstream systems learn of changes without polling",
-      "url": "https://github.com/MaximumTrainer/SdlcKnowledgeGraph/issues/76",
-      "labels": [
-        {
-          "name": "type:feature",
-          "color": "1d76db"
-        },
-        {
-          "name": "tdd:acceptance-first",
-          "color": "006b75"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-09-13T18:01:25Z",
-      "updated_at": "2026-09-13T18:01:25Z",
       "comment_count": 0
     },
     {
