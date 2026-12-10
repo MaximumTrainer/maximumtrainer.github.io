@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:18:36Z",
-  "issue_count": 213,
+  "generated_at": "2026-12-10T20:17:34Z",
+  "issue_count": 207,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 21
+      "open_issue_count": 15
     },
     {
       "name": "Developer Tools & Engineering",
@@ -56,13 +56,6 @@
       "open_issue_count": 13
     },
     {
-      "name": "MaximumTrainer_Redux",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux",
-      "description": "The original cross platform indoor cycling solution",
-      "category": "Training & Fitness",
-      "open_issue_count": 11
-    },
-    {
       "name": "synthetic-fabricate",
       "url": "https://github.com/MaximumTrainer/synthetic-fabricate",
       "description": "experimental synthetic data generation engine",
@@ -75,6 +68,13 @@
       "description": "# Freelap → intervals.icu Sprint Sync  Takes a timed sprint session from a Freelap system and writes it into intervals.icu — as structured intervals, summary custom fields and a human-readable rep table — then reads the activity back and reports every way it differs from what was intended.",
       "category": "Training & Fitness",
       "open_issue_count": 8
+    },
+    {
+      "name": "MaximumTrainer_Redux",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux",
+      "description": "The original cross platform indoor cycling solution",
+      "category": "Training & Fitness",
+      "open_issue_count": 5
     },
     {
       "name": "llm-cad",
@@ -92,29 +92,6 @@
     }
   ],
   "issues": [
-    {
-      "id": "I_kwDOCvwDlc8AAAABnMTlRw",
-      "repo": "MaximumTrainer_Redux",
-      "number": 676,
-      "title": "WASM log window: add show/minimise toggle button",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/676",
-      "labels": [
-        {
-          "name": "enhancement",
-          "color": "a2eeef"
-        },
-        {
-          "name": "ui",
-          "color": "d93f0b"
-        }
-      ],
-      "assignees": [
-        "MaximumTrainer"
-      ],
-      "created_at": "2026-12-10T16:25:07Z",
-      "updated_at": "2026-12-10T16:25:07Z",
-      "comment_count": 0
-    },
     {
       "id": "I_kwDOUJBGPs8AAAABldcwFQ",
       "repo": "llm-cad",
@@ -991,18 +968,6 @@
       "comment_count": 1
     },
     {
-      "id": "I_kwDOCvwDlc8AAAABZySJYQ",
-      "repo": "MaximumTrainer_Redux",
-      "number": 391,
-      "title": "Rowing: bundled rowing workout plan(s) with spm and pace targets",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/391",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-10-25T14:15:53Z",
-      "updated_at": "2026-10-25T14:16:45Z",
-      "comment_count": 1
-    },
-    {
       "id": "I_kwDOCvwDlc8AAAABZySkjA",
       "repo": "MaximumTrainer_Redux",
       "number": 397,
@@ -1012,18 +977,6 @@
       "assignees": [],
       "created_at": "2026-10-25T14:16:40Z",
       "updated_at": "2026-10-25T14:16:40Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABZyShSA",
-      "repo": "MaximumTrainer_Redux",
-      "number": 396,
-      "title": "Rowing: WASM (Web Bluetooth) support for FTMS rowers",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/396",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-10-25T14:16:35Z",
-      "updated_at": "2026-10-25T14:16:35Z",
       "comment_count": 0
     },
     {
@@ -1048,42 +1001,6 @@
       "assignees": [],
       "created_at": "2026-10-25T14:16:04Z",
       "updated_at": "2026-10-25T14:16:04Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABZySF0A",
-      "repo": "MaximumTrainer_Redux",
-      "number": 390,
-      "title": "Rowing (Beta): stroke-rate (spm) targets in workouts instead of cycling rpm cadence",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/390",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-10-25T14:15:47Z",
-      "updated_at": "2026-10-25T14:15:47Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABZySBUA",
-      "repo": "MaximumTrainer_Redux",
-      "number": 389,
-      "title": "Rowing (Beta): use device-reported distance and stroke count from FTMS Rower Data",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/389",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-10-25T14:15:39Z",
-      "updated_at": "2026-10-25T14:15:39Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABZyR77g",
-      "repo": "MaximumTrainer_Redux",
-      "number": 388,
-      "title": "Rowing (Beta): show \"Provided by rower\" on Power/Cadence slots when a Rower is paired",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/388",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-10-25T14:15:30Z",
-      "updated_at": "2026-10-25T14:15:30Z",
       "comment_count": 0
     },
     {
