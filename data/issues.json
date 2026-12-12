@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:18:20Z",
+  "generated_at": "2026-12-12T17:15:02Z",
   "issue_count": 207,
   "repo_count": 9,
   "category_count": 4,
@@ -93,6 +93,18 @@
   ],
   "issues": [
     {
+      "id": "I_kwDOCvwDlc8AAAABnSPY5g",
+      "repo": "MaximumTrainer_Redux",
+      "number": 690,
+      "title": "Rebranding",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/690",
+      "labels": [],
+      "assignees": [],
+      "created_at": "2026-12-10T21:54:58Z",
+      "updated_at": "2026-12-12T16:36:10Z",
+      "comment_count": 2
+    },
+    {
       "id": "I_kwDOCvwDlc8AAAABn0os9A",
       "repo": "MaximumTrainer_Redux",
       "number": 757,
@@ -118,18 +130,6 @@
       "created_at": "2026-12-12T16:11:09Z",
       "updated_at": "2026-12-12T16:11:09Z",
       "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABnSPY5g",
-      "repo": "MaximumTrainer_Redux",
-      "number": 690,
-      "title": "Rebranding",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/690",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-12-10T21:54:58Z",
-      "updated_at": "2026-12-12T16:06:41Z",
-      "comment_count": 1
     },
     {
       "id": "I_kwDOCvwDlc8AAAABnyuO5g",
