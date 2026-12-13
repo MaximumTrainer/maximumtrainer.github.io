@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:19:57Z",
-  "issue_count": 205,
+  "generated_at": "2026-12-13T20:17:50Z",
+  "issue_count": 207,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 13
+      "open_issue_count": 15
     },
     {
       "name": "Developer Tools & Engineering",
@@ -74,7 +74,7 @@
       "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux",
       "description": "The original cross platform indoor cycling solution",
       "category": "Training & Fitness",
-      "open_issue_count": 3
+      "open_issue_count": 5
     },
     {
       "name": "llm-cad",
@@ -92,6 +92,69 @@
     }
   ],
   "issues": [
+    {
+      "id": "I_kwDOCvwDlc8AAAABoGWr-Q",
+      "repo": "MaximumTrainer_Redux",
+      "number": 798,
+      "title": "Open workout road: hop on the course of the day and ride with everyone doing a workout",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/798",
+      "labels": [
+        {
+          "name": "feature",
+          "color": "0075ca"
+        },
+        {
+          "name": "networking",
+          "color": "0052cc"
+        }
+      ],
+      "assignees": [],
+      "created_at": "2026-12-13T20:08:21Z",
+      "updated_at": "2026-12-13T20:09:41Z",
+      "comment_count": 0
+    },
+    {
+      "id": "I_kwDOCvwDlc8AAAABoGKWlQ",
+      "repo": "MaximumTrainer_Redux",
+      "number": 797,
+      "title": "A workout on a course together, with keep-together",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/797",
+      "labels": [
+        {
+          "name": "feature",
+          "color": "0075ca"
+        },
+        {
+          "name": "networking",
+          "color": "0052cc"
+        }
+      ],
+      "assignees": [],
+      "created_at": "2026-12-13T19:51:53Z",
+      "updated_at": "2026-12-13T20:08:26Z",
+      "comment_count": 0
+    },
+    {
+      "id": "I_kwDOCvwDlc8AAAABoGKVzA",
+      "repo": "MaximumTrainer_Redux",
+      "number": 796,
+      "title": "Ride a course together: group rides on the courses (real riders on the road, bots clearly marked)",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/796",
+      "labels": [
+        {
+          "name": "feature",
+          "color": "0075ca"
+        },
+        {
+          "name": "networking",
+          "color": "0052cc"
+        }
+      ],
+      "assignees": [],
+      "created_at": "2026-12-13T19:51:52Z",
+      "updated_at": "2026-12-13T19:51:52Z",
+      "comment_count": 0
+    },
     {
       "id": "I_kwDOCvwDlc8AAAABn0os9A",
       "repo": "MaximumTrainer_Redux",
@@ -117,18 +180,6 @@
       ],
       "created_at": "2026-12-12T16:11:09Z",
       "updated_at": "2026-12-13T10:25:47Z",
-      "comment_count": 2
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABnSPY5g",
-      "repo": "MaximumTrainer_Redux",
-      "number": 690,
-      "title": "Rebranding",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/690",
-      "labels": [],
-      "assignees": [],
-      "created_at": "2026-12-10T21:54:58Z",
-      "updated_at": "2026-12-12T16:36:10Z",
       "comment_count": 2
     },
     {
