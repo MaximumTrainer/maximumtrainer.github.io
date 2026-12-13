@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:17:50Z",
+  "generated_at": "2026-12-13T21:15:48Z",
   "issue_count": 207,
   "repo_count": 9,
   "category_count": 4,
@@ -93,10 +93,35 @@
   ],
   "issues": [
     {
+      "id": "I_kwDOCvwDlc8AAAABoG4Ang",
+      "repo": "MaximumTrainer_Redux",
+      "number": 802,
+      "title": "Course standings: places of 100 and over run into the name",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/802",
+      "labels": [
+        {
+          "name": "bug",
+          "color": "d73a4a"
+        },
+        {
+          "name": "Priority-Low",
+          "color": "0e8a16"
+        },
+        {
+          "name": "ui",
+          "color": "d93f0b"
+        }
+      ],
+      "assignees": [],
+      "created_at": "2026-12-13T20:53:02Z",
+      "updated_at": "2026-12-13T20:53:02Z",
+      "comment_count": 0
+    },
+    {
       "id": "I_kwDOCvwDlc8AAAABoGWr-Q",
       "repo": "MaximumTrainer_Redux",
       "number": 798,
-      "title": "Open workout road: hop on the course of the day and ride with everyone doing a workout",
+      "title": "Open road: hop on the course of the day and ride with everyone online, workout or free ride",
       "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/798",
       "labels": [
         {
@@ -110,14 +135,14 @@
       ],
       "assignees": [],
       "created_at": "2026-12-13T20:08:21Z",
-      "updated_at": "2026-12-13T20:09:41Z",
-      "comment_count": 0
+      "updated_at": "2026-12-13T20:53:01Z",
+      "comment_count": 3
     },
     {
       "id": "I_kwDOCvwDlc8AAAABoGKWlQ",
       "repo": "MaximumTrainer_Redux",
       "number": 797,
-      "title": "A workout on a course together, with keep-together",
+      "title": "Private group ride: a workout on a course together, with keep-together",
       "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/797",
       "labels": [
         {
@@ -131,29 +156,8 @@
       ],
       "assignees": [],
       "created_at": "2026-12-13T19:51:53Z",
-      "updated_at": "2026-12-13T20:08:26Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABoGKVzA",
-      "repo": "MaximumTrainer_Redux",
-      "number": 796,
-      "title": "Ride a course together: group rides on the courses (real riders on the road, bots clearly marked)",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/796",
-      "labels": [
-        {
-          "name": "feature",
-          "color": "0075ca"
-        },
-        {
-          "name": "networking",
-          "color": "0052cc"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-12-13T19:51:52Z",
-      "updated_at": "2026-12-13T19:51:52Z",
-      "comment_count": 0
+      "updated_at": "2026-12-13T20:42:18Z",
+      "comment_count": 1
     },
     {
       "id": "I_kwDOCvwDlc8AAAABn0os9A",
