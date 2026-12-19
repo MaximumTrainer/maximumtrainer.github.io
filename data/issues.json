@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T14:12:46Z",
-  "issue_count": 211,
+  "generated_at": "2026-12-19T15:12:12Z",
+  "issue_count": 207,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 19
+      "open_issue_count": 15
     },
     {
       "name": "Developer Tools & Engineering",
@@ -56,18 +56,18 @@
       "open_issue_count": 13
     },
     {
-      "name": "freelap-intervals",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals",
-      "description": "# Freelap → intervals.icu Sprint Sync  Takes a timed sprint session from a Freelap system and writes it into intervals.icu — as structured intervals, summary custom fields and a human-readable rep table — then reads the activity back and reports every way it differs from what was intended.",
-      "category": "Training & Fitness",
-      "open_issue_count": 11
-    },
-    {
       "name": "synthetic-fabricate",
       "url": "https://github.com/MaximumTrainer/synthetic-fabricate",
       "description": "experimental synthetic data generation engine",
       "category": "Data & LLM Experiments",
       "open_issue_count": 10
+    },
+    {
+      "name": "freelap-intervals",
+      "url": "https://github.com/MaximumTrainer/freelap-intervals",
+      "description": "# Freelap → intervals.icu Sprint Sync  Takes a timed sprint session from a Freelap system and writes it into intervals.icu — as structured intervals, summary custom fields and a human-readable rep table — then reads the activity back and reports every way it differs from what was intended.",
+      "category": "Training & Fitness",
+      "open_issue_count": 7
     },
     {
       "name": "MaximumTrainer_Redux",
@@ -92,6 +92,34 @@
     }
   ],
   "issues": [
+    {
+      "id": "I_kwDOUJDYXs8AAAABqHT1mw",
+      "repo": "freelap-intervals",
+      "number": 41,
+      "title": "Document running the sync end to end: the real MyFreelap export, one-to-one and many-to-one",
+      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/41",
+      "labels": [],
+      "assignees": [
+        "MaximumTrainer"
+      ],
+      "created_at": "2026-12-19T12:21:33Z",
+      "updated_at": "2026-12-19T14:44:59Z",
+      "comment_count": 0
+    },
+    {
+      "id": "I_kwDOUJDYXs8AAAABqIpsdQ",
+      "repo": "freelap-intervals",
+      "number": 46,
+      "title": "Connect the web app to MyFreelap's real workouts API, or accept its saved data",
+      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/46",
+      "labels": [],
+      "assignees": [
+        "MaximumTrainer"
+      ],
+      "created_at": "2026-12-19T14:19:50Z",
+      "updated_at": "2026-12-19T14:19:55Z",
+      "comment_count": 0
+    },
     {
       "id": "I_kwDOUJDYXs8AAAABqH9yJg",
       "repo": "freelap-intervals",
@@ -132,20 +160,6 @@
       ],
       "created_at": "2026-12-19T12:21:34Z",
       "updated_at": "2026-12-19T12:21:43Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOUJDYXs8AAAABqHT1mw",
-      "repo": "freelap-intervals",
-      "number": 41,
-      "title": "Document running the sync end to end: the real MyFreelap export, one-to-one and many-to-one",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/41",
-      "labels": [],
-      "assignees": [
-        "MaximumTrainer"
-      ],
-      "created_at": "2026-12-19T12:21:33Z",
-      "updated_at": "2026-12-19T12:21:41Z",
       "comment_count": 0
     },
     {
@@ -2866,31 +2880,6 @@
       "comment_count": 1
     },
     {
-      "id": "I_kwDOUJDYXs8AAAABO4n3Uw",
-      "repo": "freelap-intervals",
-      "number": 13,
-      "title": "C6 · Identify our intervals by tag as well as name",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/13",
-      "labels": [
-        {
-          "name": "P3",
-          "color": "fbca04"
-        },
-        {
-          "name": "area: correctness",
-          "color": "1d76db"
-        },
-        {
-          "name": "effort: S",
-          "color": "ededed"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-08-30T19:09:06Z",
-      "updated_at": "2026-09-01T11:18:12Z",
-      "comment_count": 1
-    },
-    {
       "id": "I_kwDOUJnj1s8AAAABPHHSvg",
       "repo": "chorus",
       "number": 145,
@@ -5033,48 +5022,6 @@
       "comment_count": 0
     },
     {
-      "id": "I_kwDOUJDYXs8AAAABO4qQhw",
-      "repo": "freelap-intervals",
-      "number": 36,
-      "title": "B5 · Validate a synthetic FIT with the official Garmin FIT SDK",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/36",
-      "labels": [
-        {
-          "name": "area: correctness",
-          "color": "1d76db"
-        },
-        {
-          "name": "blocked: external",
-          "color": "000000"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-08-30T19:17:47Z",
-      "updated_at": "2026-08-30T19:17:47Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOUJDYXs8AAAABO4qQKw",
-      "repo": "freelap-intervals",
-      "number": 35,
-      "title": "B4 · Confirm every intervals.icu endpoint against the live API",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/35",
-      "labels": [
-        {
-          "name": "area: correctness",
-          "color": "1d76db"
-        },
-        {
-          "name": "blocked: external",
-          "color": "000000"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-08-30T19:17:46Z",
-      "updated_at": "2026-08-30T19:17:46Z",
-      "comment_count": 0
-    },
-    {
       "id": "I_kwDOUJDYXs8AAAABO4qP4g",
       "repo": "freelap-intervals",
       "number": 34,
@@ -5093,48 +5040,6 @@
       "assignees": [],
       "created_at": "2026-08-30T19:17:44Z",
       "updated_at": "2026-08-30T19:17:44Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOUJDYXs8AAAABO4qPkw",
-      "repo": "freelap-intervals",
-      "number": 33,
-      "title": "B2 · Collect 10+ real CSV exports with varied app settings",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/33",
-      "labels": [
-        {
-          "name": "area: testing",
-          "color": "c5def5"
-        },
-        {
-          "name": "blocked: external",
-          "color": "000000"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-08-30T19:17:43Z",
-      "updated_at": "2026-08-30T19:17:43Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOUJDYXs8AAAABO4qPOA",
-      "repo": "freelap-intervals",
-      "number": 32,
-      "title": "B1 · Capture real MyFreelap traffic and reconcile the adapter",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/32",
-      "labels": [
-        {
-          "name": "area: feature",
-          "color": "0e8a16"
-        },
-        {
-          "name": "blocked: external",
-          "color": "000000"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-08-30T19:17:42Z",
-      "updated_at": "2026-08-30T19:17:42Z",
       "comment_count": 0
     }
   ]
