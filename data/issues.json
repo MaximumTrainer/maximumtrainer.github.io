@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T15:12:12Z",
-  "issue_count": 207,
+  "generated_at": "2026-12-19T16:14:03Z",
+  "issue_count": 206,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 15
+      "open_issue_count": 14
     },
     {
       "name": "Developer Tools & Engineering",
@@ -67,7 +67,7 @@
       "url": "https://github.com/MaximumTrainer/freelap-intervals",
       "description": "# Freelap → intervals.icu Sprint Sync  Takes a timed sprint session from a Freelap system and writes it into intervals.icu — as structured intervals, summary custom fields and a human-readable rep table — then reads the activity back and reports every way it differs from what was intended.",
       "category": "Training & Fitness",
-      "open_issue_count": 7
+      "open_issue_count": 6
     },
     {
       "name": "MaximumTrainer_Redux",
@@ -93,17 +93,38 @@
   ],
   "issues": [
     {
-      "id": "I_kwDOUJDYXs8AAAABqHT1mw",
+      "id": "I_kwDOUJDYXs8AAAABO4qP4g",
       "repo": "freelap-intervals",
-      "number": 41,
-      "title": "Document running the sync end to end: the real MyFreelap export, one-to-one and many-to-one",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/41",
+      "number": 34,
+      "title": "B3 · Register the intervals.icu OAuth app",
+      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/34",
+      "labels": [
+        {
+          "name": "area: operations",
+          "color": "006b75"
+        },
+        {
+          "name": "blocked: external",
+          "color": "000000"
+        }
+      ],
+      "assignees": [],
+      "created_at": "2026-08-30T19:17:44Z",
+      "updated_at": "2026-12-19T15:41:23Z",
+      "comment_count": 0
+    },
+    {
+      "id": "I_kwDOUJDYXs8AAAABqJXECA",
+      "repo": "freelap-intervals",
+      "number": 48,
+      "title": "Ship the sync as a GitHub Pages app where athletes link MyFreelap and intervals.icu",
+      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/48",
       "labels": [],
       "assignees": [
         "MaximumTrainer"
       ],
-      "created_at": "2026-12-19T12:21:33Z",
-      "updated_at": "2026-12-19T14:44:59Z",
+      "created_at": "2026-12-19T15:20:07Z",
+      "updated_at": "2026-12-19T15:21:43Z",
       "comment_count": 0
     },
     {
@@ -146,20 +167,6 @@
       ],
       "created_at": "2026-12-19T13:19:26Z",
       "updated_at": "2026-12-19T13:19:27Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOUJDYXs8AAAABqHT2rQ",
-      "repo": "freelap-intervals",
-      "number": 42,
-      "title": "Automate the sync as a GitHub Action, with a github.com setup guide",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/42",
-      "labels": [],
-      "assignees": [
-        "MaximumTrainer"
-      ],
-      "created_at": "2026-12-19T12:21:34Z",
-      "updated_at": "2026-12-19T12:21:43Z",
       "comment_count": 0
     },
     {
@@ -5019,27 +5026,6 @@
       "assignees": [],
       "created_at": "2026-08-30T19:17:48Z",
       "updated_at": "2026-08-30T19:17:48Z",
-      "comment_count": 0
-    },
-    {
-      "id": "I_kwDOUJDYXs8AAAABO4qP4g",
-      "repo": "freelap-intervals",
-      "number": 34,
-      "title": "B3 · Register the intervals.icu OAuth app",
-      "url": "https://github.com/MaximumTrainer/freelap-intervals/issues/34",
-      "labels": [
-        {
-          "name": "area: operations",
-          "color": "006b75"
-        },
-        {
-          "name": "blocked: external",
-          "color": "000000"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-08-30T19:17:44Z",
-      "updated_at": "2026-08-30T19:17:44Z",
       "comment_count": 0
     }
   ]
