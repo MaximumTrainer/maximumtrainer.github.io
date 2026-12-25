@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T11:13:04Z",
-  "issue_count": 203,
+  "generated_at": "2026-12-25T09:15:25Z",
+  "issue_count": 204,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 11
+      "open_issue_count": 12
     },
     {
       "name": "Developer Tools & Engineering",
@@ -67,7 +67,7 @@
       "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux",
       "description": "The original cross platform indoor cycling solution",
       "category": "Training & Fitness",
-      "open_issue_count": 6
+      "open_issue_count": 7
     },
     {
       "name": "freelap-intervals",
@@ -92,6 +92,18 @@
     }
   ],
   "issues": [
+    {
+      "id": "I_kwDOCvwDlc8AAAABsSOnJw",
+      "repo": "MaximumTrainer_Redux",
+      "number": 805,
+      "title": "Jet black victory - USB support",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/805",
+      "labels": [],
+      "assignees": [],
+      "created_at": "2026-12-25T08:21:30Z",
+      "updated_at": "2026-12-25T08:26:20Z",
+      "comment_count": 1
+    },
     {
       "id": "I_kwDOUJDYXs8AAAABqIpsdQ",
       "repo": "freelap-intervals",
