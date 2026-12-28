@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T09:15:25Z",
-  "issue_count": 204,
+  "generated_at": "2026-12-28T21:13:10Z",
+  "issue_count": 203,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 12
+      "open_issue_count": 11
     },
     {
       "name": "Developer Tools & Engineering",
@@ -67,7 +67,7 @@
       "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux",
       "description": "The original cross platform indoor cycling solution",
       "category": "Training & Fitness",
-      "open_issue_count": 7
+      "open_issue_count": 6
     },
     {
       "name": "freelap-intervals",
@@ -92,6 +92,31 @@
     }
   ],
   "issues": [
+    {
+      "id": "I_kwDOCvwDlc8AAAABoG4Ang",
+      "repo": "MaximumTrainer_Redux",
+      "number": 802,
+      "title": "Course standings: places of 100 and over run into the name",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/802",
+      "labels": [
+        {
+          "name": "bug",
+          "color": "d73a4a"
+        },
+        {
+          "name": "Priority-Low",
+          "color": "0e8a16"
+        },
+        {
+          "name": "ui",
+          "color": "d93f0b"
+        }
+      ],
+      "assignees": [],
+      "created_at": "2026-12-13T20:53:02Z",
+      "updated_at": "2026-12-28T20:36:11Z",
+      "comment_count": 0
+    },
     {
       "id": "I_kwDOCvwDlc8AAAABsSOnJw",
       "repo": "MaximumTrainer_Redux",
@@ -145,31 +170,6 @@
       "comment_count": 0
     },
     {
-      "id": "I_kwDOCvwDlc8AAAABoG4Ang",
-      "repo": "MaximumTrainer_Redux",
-      "number": 802,
-      "title": "Course standings: places of 100 and over run into the name",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/802",
-      "labels": [
-        {
-          "name": "bug",
-          "color": "d73a4a"
-        },
-        {
-          "name": "Priority-Low",
-          "color": "0e8a16"
-        },
-        {
-          "name": "ui",
-          "color": "d93f0b"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-12-13T20:53:02Z",
-      "updated_at": "2026-12-13T20:53:02Z",
-      "comment_count": 0
-    },
-    {
       "id": "I_kwDOCvwDlc8AAAABoGWr-Q",
       "repo": "MaximumTrainer_Redux",
       "number": 798,
@@ -210,33 +210,6 @@
       "created_at": "2026-12-13T19:51:53Z",
       "updated_at": "2026-12-13T20:42:18Z",
       "comment_count": 1
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABn0os9A",
-      "repo": "MaximumTrainer_Redux",
-      "number": 757,
-      "title": "Enable CodeQL and Dependabot security scanning on pushes to master",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/757",
-      "labels": [
-        {
-          "name": "enhancement",
-          "color": "a2eeef"
-        },
-        {
-          "name": "dependencies",
-          "color": "0366d6"
-        },
-        {
-          "name": "github_actions",
-          "color": "000000"
-        }
-      ],
-      "assignees": [
-        "MaximumTrainer"
-      ],
-      "created_at": "2026-12-12T16:11:09Z",
-      "updated_at": "2026-12-13T10:25:47Z",
-      "comment_count": 2
     },
     {
       "id": "I_kwDOCvwDlc8AAAABZyR2xQ",
