@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T22:14:05Z",
-  "issue_count": 202,
+  "generated_at": "2026-12-29T08:20:38Z",
+  "issue_count": 201,
   "repo_count": 9,
   "category_count": 4,
   "truncated": false,
@@ -8,7 +8,7 @@
     {
       "name": "Training & Fitness",
       "repo_count": 3,
-      "open_issue_count": 10
+      "open_issue_count": 9
     },
     {
       "name": "Developer Tools & Engineering",
@@ -67,7 +67,7 @@
       "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux",
       "description": "The original cross platform indoor cycling solution",
       "category": "Training & Fitness",
-      "open_issue_count": 5
+      "open_issue_count": 4
     },
     {
       "name": "freelap-intervals",
@@ -92,6 +92,27 @@
     }
   ],
   "issues": [
+    {
+      "id": "I_kwDOCvwDlc8AAAABoGKWlQ",
+      "repo": "MaximumTrainer_Redux",
+      "number": 797,
+      "title": "Private group ride: a workout on a course together, with keep-together",
+      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/797",
+      "labels": [
+        {
+          "name": "feature",
+          "color": "0075ca"
+        },
+        {
+          "name": "networking",
+          "color": "0052cc"
+        }
+      ],
+      "assignees": [],
+      "created_at": "2026-12-13T19:51:53Z",
+      "updated_at": "2026-12-29T08:13:00Z",
+      "comment_count": 1
+    },
     {
       "id": "I_kwDOCvwDlc8AAAABsSOnJw",
       "repo": "MaximumTrainer_Redux",
@@ -143,48 +164,6 @@
       "created_at": "2026-12-16T16:18:53Z",
       "updated_at": "2026-12-16T16:18:53Z",
       "comment_count": 0
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABoGWr-Q",
-      "repo": "MaximumTrainer_Redux",
-      "number": 798,
-      "title": "Open road: hop on the course of the day and ride with everyone online, workout or free ride",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/798",
-      "labels": [
-        {
-          "name": "feature",
-          "color": "0075ca"
-        },
-        {
-          "name": "networking",
-          "color": "0052cc"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-12-13T20:08:21Z",
-      "updated_at": "2026-12-13T20:53:01Z",
-      "comment_count": 3
-    },
-    {
-      "id": "I_kwDOCvwDlc8AAAABoGKWlQ",
-      "repo": "MaximumTrainer_Redux",
-      "number": 797,
-      "title": "Private group ride: a workout on a course together, with keep-together",
-      "url": "https://github.com/MaximumTrainer/MaximumTrainer_Redux/issues/797",
-      "labels": [
-        {
-          "name": "feature",
-          "color": "0075ca"
-        },
-        {
-          "name": "networking",
-          "color": "0052cc"
-        }
-      ],
-      "assignees": [],
-      "created_at": "2026-12-13T19:51:53Z",
-      "updated_at": "2026-12-13T20:42:18Z",
-      "comment_count": 1
     },
     {
       "id": "I_kwDOCvwDlc8AAAABZyR2xQ",
